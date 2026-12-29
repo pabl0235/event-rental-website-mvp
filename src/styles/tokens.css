@@ -1,0 +1,21 @@
+:root {
+  --color-navy: #14213d;
+  --color-red: #c8261b;
+  --color-yellow: #ffc531;
+  --color-teal: #0e7c7b;
+  --color-white: #ffffff;
+  --color-surface: #f4f7fb;
+
+  --font-base: system-ui, sans-serif;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: clamp(2rem, 6vw, 3.5rem);
+
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+  --space-xl: 4rem;
+
+  --radius: 0.5rem;
+  --max-width: 70rem;
+}
