@@ -6,7 +6,7 @@ export const business = {
   about: 'Somos una empresa Queretana con 5 años de experiencia haciendo que las fiestas sean divertidas y sin complicaciones. Este texto es de demostración.',
   serviceArea: 'Zona de servicio por confirmar',
   // Country code + number, digits only. Empty: WhatsApp asks you to pick a contact.
-  whatsapp: '',
+  whatsapp: '522299007793',
 }
 
 export const navLinks = [
