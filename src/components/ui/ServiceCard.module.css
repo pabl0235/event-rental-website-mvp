@@ -1,0 +1,16 @@
+.card {
+  overflow: hidden;
+  border: 1px solid #d5ddea;
+  border-radius: var(--radius);
+  background: var(--color-white);
+}
+.media {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--color-yellow);
+}
+.body { padding: var(--space-md); }
+.body h3 { margin-top: 0; }

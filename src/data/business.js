@@ -3,6 +3,10 @@ export const business = {
   name: 'Fiesta Demo Rentas',
   tagline: 'Inflables, sonido y torito mecánico para tu evento',
   description: 'Renta de equipo para cumpleaños, reuniones familiares y fiestas.',
+  about: 'Ayudamos a que tu fiesta sea divertida y sin complicaciones. Este texto es de demostración.',
+  serviceArea: 'Zona de servicio por confirmar',
+  // Country code + number, digits only. Empty: WhatsApp asks you to pick a contact.
+  whatsapp: '',
 }
 
 export const navLinks = [
