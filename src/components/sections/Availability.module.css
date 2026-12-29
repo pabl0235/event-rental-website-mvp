@@ -1,0 +1,19 @@
+.calendar { max-width: 32rem; }
+.header { display: flex; justify-content: space-between; align-items: center; }
+.header h3 { text-transform: capitalize; }
+.header button { font: inherit; padding: var(--space-sm); }
+.grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.25rem; text-align: center; }
+.day {
+  display: flex;
+  flex-direction: column;
+  min-height: 3rem;
+  padding: 0.25rem;
+  border: 1px solid #d5ddea;
+  border-radius: var(--radius);
+  background: var(--color-white);
+}
+.tentative { background: var(--color-yellow); }
+.confirmed { background: var(--color-red); color: var(--color-white); }
+.past { opacity: 0.4; }
+.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.legend { padding-left: 1.2rem; }

@@ -1,0 +1,11 @@
+.form { max-width: 32rem; }
+.submit {
+  font: inherit;
+  font-weight: 700;
+  padding: var(--space-sm) var(--space-lg);
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--color-red);
+  color: var(--color-white);
+  cursor: pointer;
+}

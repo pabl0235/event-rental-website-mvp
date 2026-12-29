@@ -3,8 +3,9 @@ import Footer from './components/layout/Footer'
 import Hero from './components/sections/Hero'
 import About from './components/sections/About'
 import Services from './components/sections/Services'
+import Availability from './components/sections/Availability'
+import QuoteForm from './components/sections/QuoteForm'
 import Contact from './components/sections/Contact'
-import Section from './components/ui/Section'
 
 function App() {
   return (
@@ -14,8 +15,8 @@ function App() {
         <Hero />
         <About />
         <Services />
-        <Section id="disponibilidad" title="Disponibilidad"><p>Próximamente.</p></Section>
-        <Section id="cotizar" title="Cotizar"><p>Próximamente.</p></Section>
+        <Availability />
+        <QuoteForm />
         <Contact />
       </main>
       <Footer />

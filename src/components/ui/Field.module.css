@@ -1,0 +1,9 @@
+.field { display: flex; flex-direction: column; margin-bottom: var(--space-md); }
+.field input, .field select, .field textarea {
+  font: inherit;
+  padding: var(--space-sm);
+  border: 1px solid #6b7690;
+  border-radius: var(--radius);
+}
+.field [aria-invalid='true'] { border-color: var(--color-red); }
+.error { margin: 0; color: var(--color-red); }
