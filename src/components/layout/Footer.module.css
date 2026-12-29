@@ -1,1 +1,4 @@
 .footer { padding-block: var(--space-lg); background: var(--color-navy); color: var(--color-white); }
+.footer summary { cursor: pointer; }
+.footer details p { max-width: 65ch; }
+.footer :focus-visible { outline-color: var(--color-yellow); }

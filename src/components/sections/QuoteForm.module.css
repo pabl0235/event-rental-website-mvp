@@ -9,3 +9,7 @@
   color: var(--color-white);
   cursor: pointer;
 }
+.services { margin: 0 0 var(--space-md); border: 1px solid #6b7690; border-radius: var(--radius); }
+.option { display: flex; align-items: center; gap: var(--space-sm); padding-block: var(--space-sm); }
+.option input { width: 1.25rem; height: 1.25rem; accent-color: var(--color-teal); }
+.error { margin: 0; color: var(--color-red); }

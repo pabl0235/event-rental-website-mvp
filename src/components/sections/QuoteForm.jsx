@@ -6,7 +6,7 @@ import { toDateKey } from '../../utils/dates'
 import { validateQuote } from '../../utils/validateQuote'
 import styles from './QuoteForm.module.css'
 
-const emptyValues = { name: '', phone: '', email: '', service: '', date: '', location: '', guests: '', comments: '' }
+const emptyValues = { name: '', phone: '', email: '', services: [], date: '', location: '', guests: '', comments: '' }
 
 function QuoteForm() {
   const [values, setValues] = useState(emptyValues)
@@ -17,6 +17,15 @@ function QuoteForm() {
     const { name, value } = event.target
     setValues({ ...values, [name]: value })
     setErrors({ ...errors, [name]: undefined })
+    setIsDone(false)
+  }
+
+  function toggleService(id) {
+    const selected = values.services.includes(id)
+      ? values.services.filter((item) => item !== id)
+      : [...values.services, id]
+    setValues({ ...values, services: selected })
+    setErrors({ ...errors, services: undefined })
     setIsDone(false)
   }
 
@@ -40,10 +49,20 @@ function QuoteForm() {
         <Field label="Nombre" autoComplete="name" {...bind('name')} />
         <Field label="Teléfono" type="tel" autoComplete="tel" {...bind('phone')} />
         <Field label="Correo (opcional)" type="email" autoComplete="email" {...bind('email')} />
-        <Field label="Servicio" as="select" {...bind('service')}>
-          <option value="">Elige un servicio</option>
-          {services.map((service) => <option key={service.id} value={service.id}>{service.name}</option>)}
-        </Field>
+        <fieldset className={styles.services} aria-describedby={errors.services ? 'services-error' : undefined}>
+          <legend>Servicios (puedes elegir varios)</legend>
+          {services.map((service) => (
+            <label key={service.id} className={styles.option}>
+              <input
+                type="checkbox"
+                checked={values.services.includes(service.id)}
+                onChange={() => toggleService(service.id)}
+              />
+              {service.name}
+            </label>
+          ))}
+          {errors.services && <p id="services-error" className={styles.error}>{errors.services}</p>}
+        </fieldset>
         <Field label="Fecha del evento" type="date" min={toDateKey(new Date())} {...bind('date')} />
         <Field label="Lugar del evento" {...bind('location')} />
         <Field label="Invitados (opcional)" type="number" min="1" {...bind('guests')} />
