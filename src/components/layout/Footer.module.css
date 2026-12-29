@@ -2,3 +2,4 @@
 .footer summary { cursor: pointer; }
 .footer details p { max-width: 65ch; }
 .footer :focus-visible { outline-color: var(--color-yellow); }
+.footer a { color: inherit; }

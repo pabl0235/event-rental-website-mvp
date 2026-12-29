@@ -15,6 +15,12 @@ function Footer() {
             sustituirse por el aviso definitivo antes de publicar la versión final.
           </p>
         </details>
+        <p>
+          <small>
+            Desarrollado por{' '}
+            <a href="https://pablo-mojica-site.netlify.app/" target="_blank" rel="noopener">Pablo</a>
+          </small>
+        </p>
       </div>
     </footer>
   )
