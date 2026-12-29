@@ -1,0 +1,28 @@
+.hero {
+  position: relative;
+  padding-block: var(--space-xl);
+  background: var(--color-navy);
+  color: var(--color-white);
+}
+/* Party bunting along the bottom edge */
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 100% 0 auto;
+  height: 1rem;
+  background: conic-gradient(from -45deg at bottom, #0000, var(--color-yellow) 1deg 89deg, #0000 90deg) 50% / 2rem 100%;
+}
+.hero h1 { max-width: 18ch; margin-top: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-md); }
+.actions a {
+  padding: var(--space-sm) var(--space-lg);
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  color: var(--color-white);
+  font-weight: 700;
+  text-decoration: none;
+}
+.actions .primary { background: var(--color-red); }
+.actions .secondary { border-color: var(--color-white); }
+.actions a:hover { text-decoration: underline; }
+.hero :focus-visible { outline-color: var(--color-yellow); }

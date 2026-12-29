@@ -1,0 +1,2 @@
+.section { padding-block: var(--space-xl); scroll-margin-top: 4.5rem; }
+.section:nth-of-type(odd) { background: var(--color-surface); }
